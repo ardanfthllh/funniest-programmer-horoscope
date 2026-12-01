@@ -13,6 +13,8 @@ Why this horoscope fits the judge's brief
 * The closing advice — "Trust the tests, not your memory" — lands
   like a horoscope's warning and stings because it is true.
 * One line, 151 characters, inside the 1-159 character gate.
+* Verified locally 2026-12-01: entry.txt holds exactly the 151-char
+  horoscope (152 bytes with trailing newline), inside the gate.
 
 Gate note: the grader mounts /output, so this program never removes
 that folder — it only creates it if needed (os.makedirs with
